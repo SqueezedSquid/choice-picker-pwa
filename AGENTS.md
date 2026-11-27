@@ -1,0 +1,1 @@
+Maintain the Libela/Coin Flip dark metallic design. Keep random selection independent of animation, equal odds, no automatic spins, no test spins affecting game history. Preserve separate new-decision control, modes 1/3/5, offline assets and relative URLs. Run tests and bump service worker cache on release.
